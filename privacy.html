@@ -46,7 +46,7 @@
         <h1>Politique de confidentialité</h1>
         <p class="date">
           Dernière mise à jour et entrée en vigueur :
-          <time datetime="2026-12-04">4 décembre 2026</time>
+          <time datetime="2026-12-05">5 décembre 2026</time>
         </p>
         <p class="lead">
           Déclic est un jeu mobile d’énigmes mathématiques et logiques. Cette politique explique les
@@ -63,8 +63,8 @@
           ><span>Les rapports Sentry sont désactivés par défaut.</span>
         </p>
         <p>
-          <strong>Publicités désactivées</strong
-          ><span>La version actuelle n’affiche pas d’annonces.</span>
+          <strong>Publicité selon la version</strong
+          ><span>Versions habituelles sans pub ; essais internes avec annonces fictives.</span>
         </p>
       </div>
       <div class="layout">
@@ -165,7 +165,8 @@
                 href="https://docs.sentry.io/platforms/react-native/data-management/data-collected/"
                 >données techniques collectées</a
               >
-              et sa <a href="https://sentry.io/privacy/">politique de confidentialité</a>.
+              et sa
+              <a href="https://sentry.io/privacy/">politique de confidentialité</a>.
             </p>
           </section>
           <section id="partage">
@@ -189,18 +190,51 @@
             </p>
           </section>
           <section id="publicite">
-            <h2>Publicité et mesure d’audience</h2>
+            <h2>Publicité AdMob et choix de confidentialité</h2>
             <p>
-              La version actuelle de Déclic <strong>n’affiche pas de publicité</strong>.
-              L’intégration publicitaire préparée dans le projet est désactivée dans les profils de
-              distribution actuels. Aucun suivi publicitaire n’est activé par les fonctions de jeu.
-              Aucun service d’analytics d’audience à distance ni classement en ligne n’est
-              actuellement proposé.
+              Les versions habituelles de Déclic restent sans publicité. Une version dédiée au test
+              interne utilise
+              <strong>Google AdMob avec des annonces fictives</strong>, sans revenu publicitaire.
+              Les réglages de cette version indiquent explicitement le mode test. Le présent texte
+              couvre ces essais ; il n’annonce pas l’activation d’annonces commerciales réelles dans
+              les versions habituelles.
             </p>
             <p>
-              Avant toute activation de publicités, de comptes ou d’autres traitements nouveaux,
-              cette politique et les informations et choix présentés dans l’app seront adaptés. La
-              présente politique ne vaut pas consentement à de futures publicités personnalisées.
+              Les interstitielles peuvent apparaître sur l’action de continuation après une réussite
+              dans le parcours des classes, jamais pendant la saisie d’une réponse. Les requêtes
+              sont configurées pour des annonces non personnalisées ; cela n’exclut pas les
+              traitements techniques de Google. Une annonce fictive n’est pas un fonctionnement hors
+              connexion.
+            </p>
+            <p>
+              Lorsque ces fonctions sont activées, le SDK peut transmettre à Google l’adresse IP
+              (permettant une localisation approximative), des identifiants d’appareil ou
+              publicitaires disponibles, des interactions avec les annonces et des diagnostics
+              techniques. Déclic n’ajoute ni vos réponses ni votre progression aux requêtes
+              publicitaires. Voir la
+              <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure"
+                >description des données du SDK Google Mobile Ads</a
+              >.
+            </p>
+            <p>
+              Google User Messaging Platform (UMP) consulte et conserve localement les choix
+              publicitaires et peut afficher un formulaire, selon la région et les choix précédents.
+              L’app vérifie l’autorisation du SDK avant de charger puis d’afficher une annonce. Dans
+              une version native avec publicité, vous pouvez rouvrir les choix disponibles via
+              <strong>Réglages → Choix publicitaires</strong>. Refuser n’empêche pas de jouer ; des
+              annonces limitées peuvent rester possibles selon vos choix et les règles applicables.
+              Le texte de cette politique ne vaut pas consentement.
+            </p>
+            <p>
+              Ces échanges servent au fonctionnement et à la mesure des annonces ainsi qu’à la
+              prévention des abus. Ils sont distincts du suivi Sentry facultatif. Déclic n’intègre
+              pas de service séparé d’analytics d’audience du jeu ni de classement en ligne.
+              Consulter
+              <a href="https://policies.google.com/technologies/partner-sites?hl=fr"
+                >l’utilisation des données par Google dans les applications partenaires</a
+              >
+              et la
+              <a href="https://policies.google.com/privacy?hl=fr">politique de Google</a>.
             </p>
           </section>
           <section id="finalites">
@@ -220,21 +254,28 @@
                 de droits, ou d’une obligation légale lorsqu’elle s’applique.
               </li>
               <li>
+                <strong>Tester les fonctions publicitaires :</strong> assurer le fonctionnement et
+                la mesure des annonces de démonstration et prévenir les abus, avec le consentement
+                requis pour les accès au terminal et les traitements concernés. Les choix sont gérés
+                par UMP.
+              </li>
+              <li>
                 <strong>Afficher et sécuriser cette page :</strong> permettre sa mise à disposition
                 technique par l’hébergeur.
               </li>
             </ul>
             <p>
-              Vos données ne sont pas vendues et ne sont pas utilisées par Déclic pour prendre des
-              décisions automatisées produisant des effets juridiques à votre égard.
+              L’éditeur ne vend pas vos réponses ou votre progression. Déclic ne les utilise pas
+              pour prendre des décisions automatisées produisant des effets juridiques à votre
+              égard.
             </p>
           </section>
           <section id="prestataires">
             <h2>Destinataires, hébergement et transferts</h2>
             <p>
-              Les données locales du jeu ne sont pas accessibles à l’éditeur à distance. Lorsqu’un
-              rapport est volontairement transmis, seuls l’éditeur et les prestataires nécessaires à
-              son traitement sont destinataires des informations utiles :
+              Les données locales du jeu ne sont pas accessibles à l’éditeur à distance. Les
+              destinataires dépendent des fonctions utilisées : rapports transmis volontairement,
+              assistance et, dans les versions concernées, services publicitaires.
             </p>
             <ul>
               <li>
@@ -245,6 +286,14 @@
                 les
                 <a href="https://docs.sentry.io/security-legal-pii/security/terms/"
                   >documents juridiques et de protection des données de Sentry</a
+                >.
+              </li>
+              <li>
+                <strong>Google, via AdMob et UMP</strong>, pour les fonctions publicitaires et de
+                consentement décrites ci-dessus. Certains traitements peuvent avoir lieu hors de
+                l’Espace économique européen. Les garanties de transfert sont décrites dans les
+                <a href="https://policies.google.com/privacy/frameworks?hl=fr"
+                  >cadres de protection des données de Google</a
                 >.
               </li>
               <li>
@@ -293,6 +342,18 @@
                 pouvant vous concerner.
               </li>
               <li>
+                <strong>Choix UMP et données publicitaires :</strong> les choix locaux sont
+                conservés par le SDK pour les visites suivantes et peuvent être révisés dans les
+                réglages lorsque le formulaire est disponible. Effacer le stockage de l’app peut les
+                réinitialiser, mais efface aussi la progression et ne supprime pas les données déjà
+                reçues par Google. Google applique ses
+                <a href="https://policies.google.com/technologies/retention?hl=fr"
+                  >règles de conservation</a
+                >
+                selon les données et finalités ; Déclic ne fixe pas une durée unique pour ces
+                données.
+              </li>
+              <li>
                 <strong>Assistance et exports transmis :</strong> conservés le temps nécessaire au
                 traitement de la demande et de ses suites, en tenant compte des obligations et
                 délais légaux applicables. Les copies conservées dans vos propres services de
@@ -311,8 +372,8 @@
             </p>
             <p>
               Écrivez à
-              <a href="mailto:yassine.elhaouari@outlook.fr">yassine.elhaouari@outlook.fr</a> en
-              précisant votre demande. Nous pourrons demander les éléments nécessaires à son
+              <a href="mailto:yassine.elhaouari@outlook.fr">yassine.elhaouari@outlook.fr</a>
+              en précisant votre demande. Nous pourrons demander les éléments nécessaires à son
               traitement, sans exiger d’informations excessives. Sans compte utilisateur, un rapport
               technique n’est pas nécessairement rattachable à votre identité ; une date, une
               plateforme ou une référence peut aider à le retrouver.
@@ -335,6 +396,12 @@
               votre pays pour consentir seul aux diagnostics facultatifs, laissez cette option
               désactivée et demandez conseil à votre représentant légal. L’app ne vérifie pas
               automatiquement l’autorisation parentale.
+            </p>
+            <p>
+              Le test interne avec annonces fictives est destiné aux testeurs majeurs. L’app ne
+              vérifie pas automatiquement l’âge et n’ouvre pas par ce test une diffusion
+              publicitaire au public mineur ; des mesures adaptées doivent être mises en place avant
+              cette diffusion. Le filtre de contenu des annonces ne constitue pas un contrôle d’âge.
             </p>
             <p>
               Nous ne cherchons pas à collecter sciemment des données personnelles d’enfants de
@@ -364,8 +431,9 @@
               l’activation du traitement concerné.
             </p>
             <p>
-              La <a href="privacy-en.html" lang="en" hreflang="en">version anglaise</a> décrit les
-              mêmes pratiques. Pour toute question de compréhension, contactez l’éditeur.
+              La
+              <a href="privacy-en.html" lang="en" hreflang="en">version anglaise</a>
+              décrit les mêmes pratiques. Pour toute question de compréhension, contactez l’éditeur.
             </p>
           </section>
         </article>

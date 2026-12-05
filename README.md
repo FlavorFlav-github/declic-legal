@@ -18,7 +18,7 @@ Le code source du jeu reste dans un dépôt privé distinct. Ce dépôt ne doit 
 
 Modifier les deux politiques ensemble et mettre à jour leur date d’entrée en vigueur. Conserver les URL `privacy.html` et `privacy-en.html` utilisées dans les stores et l’application. Toute activation de publicité, connexion, synchronisation ou analytics demande une revue du texte et des choix de consentement avant diffusion.
 
-La politique documente la version actuelle : progression locale, journal local borné à 300 événements, Sentry facultatif, publicités désactivées. Les durées de rétention Sentry sont conditionnelles à l’offre active lors de la réception des événements ; vérifier les réglages du service si l’offre évolue.
+La politique documente la version actuelle : progression locale, journal local borné à 300 événements, Sentry facultatif, versions habituelles sans pub et test interne dédié avec annonces fictives Google AdMob/UMP. Le test publicitaire est destiné aux adultes ; la diffusion publicitaire au public mineur reste à préparer. Les durées de rétention Sentry sont conditionnelles à l’offre active lors de la réception des événements ; vérifier les réglages du service si l’offre évolue.
 
 ## Sources de vérification
 
@@ -28,6 +28,9 @@ La politique documente la version actuelle : progression locale, journal local b
 - [Données du SDK Sentry React Native](https://docs.sentry.io/platforms/react-native/data-management/data-collected/).
 - [Identifiants et confidentialité mobile Sentry](https://docs.sentry.io/security-legal-pii/security/mobile-privacy/).
 - [Rétention Sentry](https://docs.sentry.io/security-legal-pii/security/data-retention-periods/).
+- [Données du SDK Google Mobile Ads](https://developers.google.com/admob/android/privacy/play-data-disclosure).
+- [Google UMP](https://developers.google.com/admob/android/privacy).
+- [Conservation Google](https://policies.google.com/technologies/retention).
 - [Confidentialité GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 Ces informations publiques ne contiennent aucun identifiant de projet Sentry, aucune clé ni aucun code privé du jeu.

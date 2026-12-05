@@ -45,7 +45,8 @@
         <p class="eyebrow">Your data, explained</p>
         <h1>Privacy policy</h1>
         <p class="date">
-          Last updated and effective: <time datetime="2026-12-04">December 4, 2026</time>
+          Last updated and effective:
+          <time datetime="2026-12-05">December 5, 2026</time>
         </p>
         <p class="lead">
           Déclic is a mobile game of mathematical and logical riddles. This policy explains the
@@ -60,8 +61,8 @@
           ><span>Sentry error reporting is off by default.</span>
         </p>
         <p>
-          <strong>Advertising is disabled</strong
-          ><span>The current version does not display ads.</span>
+          <strong>Advertising depends on the version</strong
+          ><span>Ordinary builds are ad-free; dedicated internal tests use demo ads.</span>
         </p>
       </div>
       <div class="layout">
@@ -112,9 +113,10 @@
               </li>
             </ul>
             <p>
-              A local technical journal keeps up to the <strong>300 most recent events</strong>: app
-              openings, levels, hints, results and technical incidents. It does not record entered
-              answers and is not automatically sent to the publisher.
+              A local technical journal keeps up to the
+              <strong>300 most recent events</strong>: app openings, levels, hints, results and
+              technical incidents. It does not record entered answers and is not automatically sent
+              to the publisher.
             </p>
             <p>
               Déclic does not request your contacts, location, microphone or camera. Game features
@@ -173,17 +175,45 @@
             </p>
           </section>
           <section id="publicite">
-            <h2>Advertising and audience measurement</h2>
+            <h2>AdMob advertising and privacy choices</h2>
             <p>
-              The current version of Déclic <strong>does not display advertising</strong>. The
-              advertising integration prepared in the project is disabled in current distribution
-              profiles. Game features do not enable advertising tracking. No remote
-              audience-analytics service or online leaderboard is currently offered.
+              Ordinary Déclic builds remain ad-free. A dedicated internal-test build uses
+              <strong>Google AdMob demo ads</strong>, without generating advertising revenue. That
+              build explicitly labels test mode in Settings. This text covers those tests; it does
+              not announce live commercial advertising in ordinary builds.
             </p>
             <p>
-              Before enabling advertising, accounts or other new processing, this policy and the
-              information and choices presented in the app will be updated. This policy does not
-              provide consent to future personalised advertising.
+              Interstitials may appear when continuing after a successful class-journey riddle,
+              never while entering an answer. Requests are configured for non-personalised ads; this
+              does not exclude Google's technical processing. A demo ad is not an offline feature.
+            </p>
+            <p>
+              When these features are enabled, the SDK may send Google the IP address (which can
+              indicate approximate location), available device or advertising identifiers, ad
+              interactions and technical diagnostics. Déclic does not attach your answers or game
+              progress to ad requests. See the
+              <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure"
+                >Google Mobile Ads SDK data disclosure</a
+              >.
+            </p>
+            <p>
+              Google User Messaging Platform (UMP) checks and stores advertising choices locally and
+              may display a form depending on region and previous choices. The app checks SDK
+              permission before loading and again before showing an ad. In a native ad-enabled
+              build, reopen available choices through
+              <strong>Settings → Ad privacy choices</strong>. Declining does not prevent play;
+              limited ads may remain possible under your choices and applicable rules. This policy
+              itself does not constitute consent.
+            </p>
+            <p>
+              These exchanges support ad delivery, measurement and abuse prevention. They are
+              separate from optional Sentry reports. Déclic has no separate game audience-analytics
+              service or online leaderboard. See
+              <a href="https://policies.google.com/technologies/partner-sites?hl=en"
+                >how Google uses data from partner apps</a
+              >
+              and
+              <a href="https://policies.google.com/privacy?hl=en">Google's privacy policy</a>.
             </p>
           </section>
           <section id="finalites">
@@ -203,21 +233,26 @@
                 rights requests, or a legal obligation where applicable.
               </li>
               <li>
+                <strong>Testing advertising features:</strong> support demo-ad delivery, measurement
+                and abuse prevention, with consent where required for device access and related
+                processing. UMP manages the choices.
+              </li>
+              <li>
                 <strong>Displaying and securing this page:</strong> enabling its technical delivery
                 by the hosting provider.
               </li>
             </ul>
             <p>
-              Your data is not sold and is not used by Déclic to make automated decisions producing
-              legal effects concerning you.
+              The publisher does not sell your answers or game progress. Déclic does not use them to
+              make automated decisions producing legal effects concerning you.
             </p>
           </section>
           <section id="prestataires">
             <h2>Recipients, hosting and transfers</h2>
             <p>
-              The publisher cannot remotely access local game data. When a report is voluntarily
-              transmitted, only the publisher and providers needed to process it receive the
-              relevant information:
+              The publisher cannot remotely access local game data. Recipients depend on the
+              features used: voluntarily sent reports, support and, in the relevant builds,
+              advertising services.
             </p>
             <ul>
               <li>
@@ -227,6 +262,13 @@
                 arrangements and safeguards are described in
                 <a href="https://docs.sentry.io/security-legal-pii/security/terms/"
                   >Sentry’s legal and data protection documentation</a
+                >.
+              </li>
+              <li>
+                <strong>Google, through AdMob and UMP</strong>, for advertising and consent features
+                described above. Some processing may occur outside the European Economic Area. See
+                <a href="https://policies.google.com/privacy/frameworks?hl=en"
+                  >Google's data-transfer safeguards</a
                 >.
               </li>
               <li>
@@ -269,6 +311,17 @@
                 concern you.
               </li>
               <li>
+                <strong>UMP choices and advertising data:</strong> the SDK retains local choices for
+                later visits; review them in Settings when a form is available. Clearing app storage
+                may reset them but also erases progress and does not delete data already received by
+                Google. Google applies its
+                <a href="https://policies.google.com/technologies/retention?hl=en"
+                  >retention rules</a
+                >
+                by data type and purpose; Déclic does not set a single retention period for this
+                data.
+              </li>
+              <li>
                 <strong>Support and submitted exports:</strong> kept for as long as needed to handle
                 the request and its follow-up, taking applicable legal obligations and limitation
                 periods into account. Copies held by your own sharing services remain under their
@@ -307,6 +360,12 @@
               automatically verify parental authorisation.
             </p>
             <p>
+              The internal demo-ad test is intended for adult testers. The app does not
+              automatically verify age, and this test does not open advertising to younger users;
+              appropriate measures must be implemented before that rollout. An ad-content filter is
+              not an age check.
+            </p>
+            <p>
               We do not seek to knowingly collect personal data from children under 13. A parent or
               guardian may contact the publisher with questions or deletion requests.
             </p>
@@ -332,8 +391,9 @@
               processing.
             </p>
             <p>
-              The <a href="privacy.html" lang="fr" hreflang="fr">French version</a> describes the
-              same practices. Please contact the publisher if you have questions about
+              The
+              <a href="privacy.html" lang="fr" hreflang="fr">French version</a>
+              describes the same practices. Please contact the publisher if you have questions about
               interpretation.
             </p>
           </section>
