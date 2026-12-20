@@ -18,7 +18,7 @@ Le code source du jeu reste dans un dépôt privé distinct. Ce dépôt ne doit 
 
 Modifier les deux politiques ensemble et mettre à jour leur date d’entrée en vigueur. Conserver les URL `privacy.html` et `privacy-en.html` utilisées dans les stores et l’application. Toute activation de publicité, connexion, synchronisation ou analytics demande une revue du texte et des choix de consentement avant diffusion.
 
-La politique documente la version actuelle : progression locale, journal local borné à 300 événements, Sentry facultatif, versions habituelles sans pub et test interne dédié avec annonces fictives Google AdMob/UMP. Le test publicitaire est destiné aux adultes ; la diffusion publicitaire au public mineur reste à préparer. Les durées de rétention Sentry sont conditionnelles à l’offre active lors de la réception des événements ; vérifier les réglages du service si l’offre évolue.
+La politique documente la version actuelle : progression locale, journal local borné à 300 événements, Sentry facultatif, annonces interstitielles Google AdMob/UMP non personnalisées dans la version Android, et public cible de 16 ans et plus (déclaré dans Play Console). Les durées de rétention Sentry sont conditionnelles à l’offre active lors de la réception des événements ; vérifier les réglages du service si l’offre évolue.
 
 ## Sources de vérification
 
